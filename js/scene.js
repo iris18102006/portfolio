@@ -88,3 +88,31 @@ addEventListener('scroll', () => {
 });
 let tx = 0,
   ty = 0,
+  hv = 0;
+const clk = new THREE.Clock();
+(function loop() {
+  const T = clk.getElapsedTime(),
+    W = innerWidth > 800;
+  tx += ((mx / innerWidth - .5) - tx) * .05;
+  ty += ((my / innerHeight - .5) - ty) * .05;
+  kick *= .9;
+  H.position.set(W ? 2.9 : 0, W ? 0 : 2.1, 0);
+  hv += ((W ? 1 : .72) - hv) * .06;
+  r1.rotation.z = T * .4;
+  r2.rotation.x = T * .3;
+  r1.scale.setScalar(1 + kick);
+  r2.scale.setScalar(1 + kick);
+  if (helm) {
+    helm.scale.setScalar(helm.userData.b * hv * (1 + kick));
+    helm.rotation.y = Math.sin(T * .5) * .5 + tx * .9 + p * 6.28;
+    helm.rotation.x = ty * .5;
+    helm.position.y = Math.sin(T * 1.2) * .08
+  }
+  l1.position.set(Math.cos(T) * 5, 1, 3);
+  l2.position.set(-Math.cos(T) * 5, -1, 3);
+  pts.rotation.y = T * .02 + p * 2;
+  grid.position.z = (T * .6) % 1;
+  Cm.position.z = 9 - p * 1;
+  R.render(S, Cm);
+  requestAnimationFrame(loop)
+})();
