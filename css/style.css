@@ -287,3 +287,26 @@ dt {
   font-size: 13px;
   flex: 1
 }
+.card u {
+  text-decoration: none;
+  font-size: 11px;
+  color: var(--cy);
+  letter-spacing: .1em;
+  margin-top: 14px;
+  text-transform: uppercase;
+  font-weight: 700
+}
+.mq {
+  overflow: hidden;
+  white-space: nowrap;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 12px 0
+}
+.mq div {
+  display: inline-block;
+  animation: mq 30s linear infinite;
+  font: 700 16px 'Chakra Petch';
+  text-transform: uppercase;
+  letter-spacing: .12em
+}
