@@ -21,3 +21,15 @@ addEventListener('mousemove', e => {
 setInterval(() => $('clk').textContent = new Date().toLocaleTimeString('en-GB', {
   timeZone: 'Europe/Tirane'
 }), 1000);
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) {
+    e.target.classList.add('in');
+    blip(600, .08, 'triangle', .03, 1200)
+  }
+}), {
+  threshold: .15
+});
+document.querySelectorAll('.rv').forEach((e, i) => {
+  if (e.classList.contains('card')) e.style.transitionDelay = (i % 3) * .1 + 's';
+  io.observe(e)
+});
