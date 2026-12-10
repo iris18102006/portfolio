@@ -1,10 +1,13 @@
 
-## Run locally
-
-The model is loaded with `fetch`, so open it through a local server and not straight from the file:
+## Structure
 
 ```
-python3 -m http.server 8000
+index.html
+css/style.css
+js/data.js    project cards
+js/audio.js   sound
+js/ui.js      cursor, reveals, tilt
+js/boot.js    boot screen
+js/scene.js   3D scene
+assets/       helmet model
 ```
-
-Then visit http://localhost:8000
