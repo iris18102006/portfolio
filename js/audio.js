@@ -41,3 +41,12 @@ function startDrone() {
   f.connect(m).connect(ac.destination);
   drone = m
 }
+function setSound(v) {
+  on = v;
+  snd.textContent = 'Sound: ' + (v ? 'on' : 'off');
+  if (v) {
+    A();
+    startDrone();
+    drone.gain.linearRampToValueAtTime(.05, ac.currentTime + 1.5)
+  } else if (drone) drone.gain.linearRampToValueAtTime(0, ac.currentTime + .4)
+}
