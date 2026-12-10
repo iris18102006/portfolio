@@ -324,3 +324,17 @@ dt {
   gap: 14px;
   flex-wrap: wrap
 }
+.it {
+  margin-bottom: 22px
+}
+.it b {
+  font: 700 17px 'Chakra Petch';
+  text-transform: uppercase
+}
+.it small {
+  display: block;
+  color: var(--pk);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase
+}
