@@ -416,3 +416,17 @@ footer {
   opacity: 0;
   visibility: hidden
 }
+#bn {
+  font: 700 clamp(80px, 18vw, 220px)/.9 'Chakra Petch'
+}
+#bl {
+  color: var(--pk);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-size: 12px;
+  min-height: 20px
+}
+#boot .btn {
+  cursor: pointer;
+  display: none
+}
