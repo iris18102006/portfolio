@@ -352,3 +352,26 @@ dt {
   border-top: 1px solid var(--line);
   font-size: 13px
 }
+.ac b {
+  color: var(--pk);
+  font-size: 11px;
+  letter-spacing: .14em
+}
+.hz {
+  height: 10px;
+  background: repeating-linear-gradient(135deg, var(--ink) 0 10px, var(--bg) 10px 20px);
+  position: relative;
+  z-index: 2
+}
+footer {
+  padding: 24px 6vw;
+  font-size: 11px;
+  color: var(--mute);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--bg)
+}
