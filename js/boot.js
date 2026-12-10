@@ -10,3 +10,10 @@ const iv = setInterval(() => {
     $('go').style.display = $('mute').style.display = 'inline-block'
   }
 }, 50);
+$('go').onclick = () => {
+  A();
+  setSound(true);
+  blip(100, .8, 'sawtooth', .08, 2400);
+  $('boot').classList.add('off')
+};
+$('mute').onclick = () => $('boot').classList.add('off');
