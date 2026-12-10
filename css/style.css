@@ -338,3 +338,17 @@ dt {
   letter-spacing: .14em;
   text-transform: uppercase
 }
+.it p {
+  color: var(--mute);
+  font-size: 13px;
+  margin-top: 4px
+}
+.ac {
+  list-style: none;
+  padding: 0
+}
+.ac li {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+  font-size: 13px
+}
