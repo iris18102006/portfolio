@@ -63,3 +63,21 @@ const pts = new THREE.Points(pg, new THREE.PointsMaterial({
 }));
 S.add(pts);
 let helm;
+new THREE.GLTFLoader().load('assets/helmet.glb', g => {
+  const o = g.scene,
+    bx = new THREE.Box3().setFromObject(o),
+    z = bx.getSize(new THREE.Vector3());
+  o.position.sub(bx.getCenter(new THREE.Vector3()));
+  helm = new THREE.Group();
+  helm.add(o);
+  helm.userData.b = 3.6 / z.y;
+  helm.scale.setScalar(.001);
+  H.add(helm)
+}, undefined, console.error);
+function rs() {
+  R.setSize(innerWidth, innerHeight, false);
+  Cm.aspect = innerWidth / innerHeight;
+  Cm.updateProjectionMatrix()
+}
+rs();
+addEventListener('resize', rs);
