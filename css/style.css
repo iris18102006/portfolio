@@ -272,3 +272,18 @@ dt {
   border-left-color: var(--pk);
   box-shadow: 6px 6px 0 var(--ink)
 }
+.card i {
+  font: normal 11px 'JetBrains Mono';
+  color: var(--pk);
+  letter-spacing: .15em
+}
+.card h3 {
+  font-weight: 700;
+  font-size: 24px;
+  margin: 26px 0 10px
+}
+.card p {
+  color: var(--mute);
+  font-size: 13px;
+  flex: 1
+}
