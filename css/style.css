@@ -430,3 +430,45 @@ footer {
   cursor: pointer;
   display: none
 }
+@media(max-width:800px) {
+  section {
+    padding: 11vh 5vw
+  }
+
+  .hero {
+    justify-content: flex-end
+  }
+
+  .hero .panel {
+    background: rgba(242, 242, 239, .94);
+    padding: 22px;
+    border: 1px solid var(--line)
+  }
+
+  .hud span:nth-child(2) {
+    display: none
+  }
+
+  dl {
+    grid-template-columns: 90px 1fr
+  }
+}
+@media(hover:none) {
+
+  body,
+  .hud button {
+    cursor: auto
+  }
+
+  #cur {
+    display: none
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+
+  .g::before,
+  .g::after,
+  .mq div {
+    animation: none
+  }
+}
