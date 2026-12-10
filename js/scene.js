@@ -81,3 +81,10 @@ function rs() {
 }
 rs();
 addEventListener('resize', rs);
+let p = 0;
+addEventListener('scroll', () => {
+  p = scrollY / Math.max(1, document.body.scrollHeight - innerHeight);
+  $('pct').textContent = Math.round(p * 100)
+});
+let tx = 0,
+  ty = 0,
