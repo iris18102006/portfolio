@@ -33,3 +33,10 @@ document.querySelectorAll('.rv').forEach((e, i) => {
   if (e.classList.contains('card')) e.style.transitionDelay = (i % 3) * .1 + 's';
   io.observe(e)
 });
+document.querySelectorAll('.card').forEach(el => {
+  el.addEventListener('mousemove', e => {
+    const r = el.getBoundingClientRect();
+    el.style.transform = `perspective(700px) rotateY(${((e.clientX-r.left)/r.width-.5)*8}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*8}deg)`
+  });
+  el.addEventListener('mouseleave', () => el.style.transform = '')
+});
