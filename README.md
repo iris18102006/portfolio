@@ -1,13 +1,4 @@
 
-## Structure
+## Credits
 
-```
-index.html
-css/style.css
-js/data.js    project cards
-js/audio.js   sound
-js/ui.js      cursor, reveals, tilt
-js/boot.js    boot screen
-js/scene.js   3D scene
-assets/       helmet model
-```
+3D model: "Battle Damaged Sci-fi Helmet" by theblueturtle_ (CC BY 4.0). See `assets/CREDITS.md`.
