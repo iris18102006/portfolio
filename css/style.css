@@ -198,3 +198,12 @@ h2 {
   backdrop-filter: none;
   padding: 0
 }
+.hero .panel::before,
+.hero .panel::after {
+  display: none
+}
+.sub {
+  margin-top: 24px;
+  max-width: 460px;
+  color: var(--mute)
+}
