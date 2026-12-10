@@ -9,3 +9,4 @@ const P = [
 ];
 $('grid').innerHTML = P.map(p => `<a class="card rv" href="${p[4]}" target="_blank" rel="noopener"><i>[ ${p[0]} ]</i><h3>${p[1]}</h3><p>${p[2]}</p><u>${p[3]} ↗</u></a>`).join('');
 const t = ['Systems', 'Hackathons', 'Voice AI', 'Linux', 'Open source'].map(x => x + '<b>//</b>').join('');
+$('mq').innerHTML = t + t + t + t;
