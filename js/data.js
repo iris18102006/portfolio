@@ -7,3 +7,4 @@ const P = [
   ["05", "Cipher Chat", "End-to-end encrypted web chat that grew into an early-2000s style social app: profiles, feed, friends, groups, files and voice messages.", "E2EE · Web", "https://github.com/iris18102006/cipher-chat"],
   ["06", "PixelWax", "A retro pixel-art vinyl player in your browser. Drop in audio, shelve albums with generated covers, spin them with a working tonearm, EQ and pitch control.", "Vanilla JS · Web Audio", "https://github.com/iris18102006/PixelWax"]
 ];
+$('grid').innerHTML = P.map(p => `<a class="card rv" href="${p[4]}" target="_blank" rel="noopener"><i>[ ${p[0]} ]</i><h3>${p[1]}</h3><p>${p[2]}</p><u>${p[3]} ↗</u></a>`).join('');
