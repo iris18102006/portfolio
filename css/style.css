@@ -310,3 +310,17 @@ dt {
   text-transform: uppercase;
   letter-spacing: .12em
 }
+@keyframes mq {
+  to {
+    transform: translateX(-50%)
+  }
+}
+.mq b {
+  color: var(--pk);
+  margin: 0 22px
+}
+.links {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap
+}
