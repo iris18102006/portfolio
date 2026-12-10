@@ -33,3 +33,7 @@ ct.needsUpdate = true;
 ct.encoding = THREE.sRGBEncoding;
 S.environment = new THREE.PMREMGenerator(R).fromCubemap(ct).texture;
 const grid = new THREE.GridHelper(44, 44, 0xff1f5a, 0x7d8a96);
+grid.position.y = -2.7;
+grid.material.transparent = true;
+grid.material.opacity = .4;
+S.add(grid);
