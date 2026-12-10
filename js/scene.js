@@ -43,3 +43,7 @@ const rm = (r, c) => new THREE.Mesh(new THREE.TorusGeometry(r, .014, 8, 160), ne
   color: c
 }));
 const r1 = rm(2.8, 0x00b8ea),
+  r2 = rm(3.3, 0xff1f5a);
+r1.rotation.x = 1.2;
+r2.rotation.y = 1.2;
+H.add(r1, r2);
