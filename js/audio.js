@@ -18,3 +18,26 @@ function blip(f, d, ty, g, sw) {
   o.start();
   o.stop(ac.currentTime + d)
 }
+function startDrone() {
+  if (drone) return;
+  const m = ac.createGain();
+  m.gain.value = 0;
+  const f = ac.createBiquadFilter();
+  f.type = 'lowpass';
+  f.frequency.value = 380;
+  const l = ac.createOscillator();
+  l.frequency.value = .12;
+  const lg = ac.createGain();
+  lg.gain.value = 160;
+  l.connect(lg).connect(f.frequency);
+  l.start();
+  [55, 55.4, 82.5].forEach(x => {
+    const o = ac.createOscillator();
+    o.type = 'sawtooth';
+    o.frequency.value = x;
+    o.connect(f);
+    o.start()
+  });
+  f.connect(m).connect(ac.destination);
+  drone = m
+}
