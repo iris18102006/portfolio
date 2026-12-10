@@ -156,3 +156,45 @@ h2 {
   color: var(--pk);
   animation: gl2 5s infinite steps(1)
 }
+@keyframes gl {
+
+  0%,
+  93%,
+  100% {
+    clip-path: inset(0 0 100% 0)
+  }
+
+  94% {
+    clip-path: inset(20% 0 55% 0);
+    transform: translate(-5px)
+  }
+
+  97% {
+    clip-path: inset(65% 0 10% 0);
+    transform: translate(4px)
+  }
+}
+@keyframes gl2 {
+
+  0%,
+  88%,
+  100% {
+    clip-path: inset(0 0 100% 0)
+  }
+
+  90% {
+    clip-path: inset(50% 0 20% 0);
+    transform: translate(5px)
+  }
+
+  95% {
+    clip-path: inset(5% 0 80% 0);
+    transform: translate(-4px)
+  }
+}
+.hero .panel {
+  background: none;
+  border: 0;
+  backdrop-filter: none;
+  padding: 0
+}
