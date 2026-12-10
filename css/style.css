@@ -45,3 +45,28 @@ body::after {
 main,
 header,
 footer,
+.mq {
+  position: relative;
+  z-index: 2
+}
+.hud {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 24px;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  mix-blend-mode: difference;
+  color: #fff
+}
+.hud button {
+  all: unset;
+  cursor: none;
+  border-bottom: 1px solid currentColor
+}
