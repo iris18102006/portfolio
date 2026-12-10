@@ -29,3 +29,7 @@ const ec = [0, 1, 2, 3, 4, 5].map(i => {
   return c
 });
 const ct = new THREE.CubeTexture(ec);
+ct.needsUpdate = true;
+ct.encoding = THREE.sRGBEncoding;
+S.environment = new THREE.PMREMGenerator(R).fromCubemap(ct).texture;
+const grid = new THREE.GridHelper(44, 44, 0xff1f5a, 0x7d8a96);
