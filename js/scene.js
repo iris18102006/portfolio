@@ -37,3 +37,9 @@ grid.position.y = -2.7;
 grid.material.transparent = true;
 grid.material.opacity = .4;
 S.add(grid);
+const H = new THREE.Group();
+S.add(H);
+const rm = (r, c) => new THREE.Mesh(new THREE.TorusGeometry(r, .014, 8, 160), new THREE.MeshBasicMaterial({
+  color: c
+}));
+const r1 = rm(2.8, 0x00b8ea),
