@@ -50,3 +50,7 @@ function setSound(v) {
     drone.gain.linearRampToValueAtTime(.05, ac.currentTime + 1.5)
   } else if (drone) drone.gain.linearRampToValueAtTime(0, ac.currentTime + .4)
 }
+snd.onclick = () => {
+  setSound(!on);
+  blip(900, .1, 'square', .04, 300)
+};
