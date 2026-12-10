@@ -12,3 +12,12 @@ document.addEventListener('click', () => {
 });
 let mx = 0,
   my = 0;
+addEventListener('mousemove', e => {
+  mx = e.clientX;
+  my = e.clientY;
+  cur.style.left = mx + 'px';
+  cur.style.top = my + 'px'
+});
+setInterval(() => $('clk').textContent = new Date().toLocaleTimeString('en-GB', {
+  timeZone: 'Europe/Tirane'
+}), 1000);
