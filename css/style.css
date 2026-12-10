@@ -86,3 +86,23 @@ section {
   border: 1px solid var(--line)
 }
 .panel::before,
+.panel::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--pk)
+}
+.panel::before {
+  left: -1px;
+  top: -1px;
+  border-right: 0;
+  border-bottom: 0
+}
+.panel::after {
+  right: -1px;
+  bottom: -1px;
+  border-left: 0;
+  border-top: 0;
+  border-color: var(--cy)
+}
