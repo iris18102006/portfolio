@@ -56,3 +56,10 @@ for (let i = 0; i < N; i++) {
   pa.set([r * Math.sin(b) * Math.cos(a), r * Math.sin(b) * Math.sin(a), r * Math.cos(b)], i * 3)
 }
 const pg = new THREE.BufferGeometry();
+pg.setAttribute('position', new THREE.BufferAttribute(pa, 3));
+const pts = new THREE.Points(pg, new THREE.PointsMaterial({
+  color: 0x0b0b10,
+  size: .03
+}));
+S.add(pts);
+let helm;
