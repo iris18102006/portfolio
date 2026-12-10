@@ -14,3 +14,18 @@ const dl = new THREE.DirectionalLight(0xffffff, 1.1);
 dl.position.set(3, 5, 4);
 S.add(dl);
 const l1 = new THREE.PointLight(0x00c8ff, 3, 25),
+  l2 = new THREE.PointLight(0xff1f5a, 3, 25);
+S.add(l1, l2);
+const ec = [0, 1, 2, 3, 4, 5].map(i => {
+  const c = document.createElement('canvas');
+  c.width = c.height = 64;
+  const x = c.getContext('2d'),
+    g = x.createLinearGradient(0, 0, 0, 64);
+  g.addColorStop(0, '#fff');
+  g.addColorStop(.5, i % 2 ? '#9fe9ff' : '#ffd0dc');
+  g.addColorStop(1, '#444');
+  x.fillStyle = g;
+  x.fillRect(0, 0, 64, 64);
+  return c
+});
+const ct = new THREE.CubeTexture(ec);
