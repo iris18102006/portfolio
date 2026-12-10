@@ -226,3 +226,21 @@ h2 {
   transition: .2s
 }
 .btn:hover,
+.btn.f {
+  background: var(--ink);
+  color: var(--bg)
+}
+dl {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 10px 16px;
+  margin-top: 22px;
+  font-size: 13px
+}
+dt {
+  color: var(--pk);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: 11px;
+  padding-top: 2px
+}
