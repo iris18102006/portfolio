@@ -47,3 +47,12 @@ const r1 = rm(2.8, 0x00b8ea),
 r1.rotation.x = 1.2;
 r2.rotation.y = 1.2;
 H.add(r1, r2);
+const N = 1200,
+  pa = new Float32Array(N * 3);
+for (let i = 0; i < N; i++) {
+  const r = 5 + Math.random() * 10,
+    a = Math.random() * 6.28,
+    b = Math.acos(2 * Math.random() - 1);
+  pa.set([r * Math.sin(b) * Math.cos(a), r * Math.sin(b) * Math.sin(a), r * Math.cos(b)], i * 3)
+}
+const pg = new THREE.BufferGeometry();
