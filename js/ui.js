@@ -10,3 +10,5 @@ document.addEventListener('click', () => {
   kick = .18;
   blip(200, .3, 'sawtooth', .05, 1800)
 });
+let mx = 0,
+  my = 0;
