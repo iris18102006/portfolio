@@ -207,3 +207,22 @@ h2 {
   max-width: 460px;
   color: var(--mute)
 }
+.btns {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap
+}
+.btn {
+  padding: 12px 22px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  font-weight: 700;
+  background: var(--bg);
+  transition: .2s
+}
+.btn:hover,
